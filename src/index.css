@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+    --color-primary: #1abc9c;
+    --color-secondory: #2c3e50;
+    --color-light: #ffffff;
+}
+@utility container {
+  margin-inline: auto;
+  width: 90%;
+}

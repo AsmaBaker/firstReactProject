@@ -1,0 +1,5 @@
+@reference "./index.css";
+
+.input {
+  @apply border-b border-secondory pb-5;  
+}
